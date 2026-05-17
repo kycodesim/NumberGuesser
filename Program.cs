@@ -1,22 +1,28 @@
-﻿class Guesser
-{
-    int correctNum;
-    int[] userGuesses = new int[10];
-    int numGuesses = 0;
-    void Game()
+﻿class Guesser{
+    static void Main()
+    {
+        Game();
+    }
+
+    static int correctNum;
+    static int[] userGuesses = new int[10];
+    static int numGuesses = 0;
+    
+    static void Game()
     {
         bool correct = false; //boolean that becomes true once the correct number is guessed
-        int guess;//user input
+        int guess; //user input
         int maxAllowed = 10; //becomes true when total guesses exceed allowed amount
 
-        Console.WriteLine("Hello, User! I will generate a random number between 1- 50");
-        Console.WriteLine("Guess the correct number within 10 attempts given provided hints");
+        Console.WriteLine("Hello! I will generate a random number between 1- 50.");
+        Console.WriteLine($"Guess the correct number within {maxAllowed} attempts given provided hints.");
 
         Random genNum = new Random();
         correctNum = genNum.Next(1, 51);
 
         do 
         {
+            Console.Write("\nEnter your guess: ");
             guess = Convert.ToInt32(Console.ReadLine());
             userGuesses[numGuesses] = guess;
             correct = checkGuess(guess);
@@ -26,21 +32,22 @@
 
         if(correct)
         {
-            Console.WriteLine($"You guessed the number {correctNum} correctly!");
+            Console.WriteLine($"\nYou guessed the number {correctNum} correctly within {numGuesses} attempts!");
         }
         else
         {
-            Console.WriteLine($"Sorry, you did not guess correctly within {maxAllowed} attempts. Try again!");
+            Console.WriteLine($"\nSorry, you did not guess correctly within {maxAllowed} attempts. Try again!");
         }
 
         Console.WriteLine("Your guesses were:");
-
-        foreach(int num in userGuesses)
+        Console.Write("[ ");
+        for(int i=0; i < numGuesses; i++)
         {
-            Console.Write($"{num} ");
+            Console.Write($"{userGuesses[i]} ");
         }
+        Console.Write("]");
     }
-    bool checkGuess(int input)
+    static bool checkGuess(int input)
     {
         if(input == correctNum)
         {
@@ -53,7 +60,7 @@
         }
     }
 
-    void giveHint(int input)
+    static void giveHint(int input)
     {
         string hint;
 
@@ -68,5 +75,4 @@
 
         Console.WriteLine(hint);
     }
-    
 }

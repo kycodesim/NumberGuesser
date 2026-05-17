@@ -1,0 +1,15 @@
+C:\Users\pupsr\Documents\Projects\NumberGuesser\obj\Debug\net10.0\NumberGuesser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pupsr\Documents\Projects\NumberGuesser\obj\Debug\net10.0\NumberGuesser.AssemblyInfoInputs.cache
+C:\Users\pupsr\Documents\Projects\NumberGuesser\obj\Debug\net10.0\NumberGuesser.AssemblyInfo.cs
+C:\Users\pupsr\Documents\Projects\NumberGuesser\obj\Debug\net10.0\NumberGuesser.csproj.CoreCompileInputs.cache
+C:\Users\pupsr\Documents\Projects\NumberGuesser\obj\Debug\net10.0\NumberGuesser.sourcelink.json
+C:\Users\pupsr\Documents\Projects\NumberGuesser\bin\Debug\net10.0\NumberGuesser.exe
+C:\Users\pupsr\Documents\Projects\NumberGuesser\bin\Debug\net10.0\NumberGuesser.deps.json
+C:\Users\pupsr\Documents\Projects\NumberGuesser\bin\Debug\net10.0\NumberGuesser.runtimeconfig.json
+C:\Users\pupsr\Documents\Projects\NumberGuesser\bin\Debug\net10.0\NumberGuesser.dll
+C:\Users\pupsr\Documents\Projects\NumberGuesser\bin\Debug\net10.0\NumberGuesser.pdb
+C:\Users\pupsr\Documents\Projects\NumberGuesser\obj\Debug\net10.0\NumberGuesser.dll
+C:\Users\pupsr\Documents\Projects\NumberGuesser\obj\Debug\net10.0\refint\NumberGuesser.dll
+C:\Users\pupsr\Documents\Projects\NumberGuesser\obj\Debug\net10.0\NumberGuesser.pdb
+C:\Users\pupsr\Documents\Projects\NumberGuesser\obj\Debug\net10.0\NumberGuesser.genruntimeconfig.cache
+C:\Users\pupsr\Documents\Projects\NumberGuesser\obj\Debug\net10.0\ref\NumberGuesser.dll
